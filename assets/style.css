@@ -5,9 +5,12 @@
   color-scheme:light dark;
 }
 @media (prefers-color-scheme: dark){
-  :root{ --bg:#0f1218; --surface:#171b23; --text:#e6e8ec; --muted:#9aa2b1; --line:#262b35;
-         --accent:#7fa6ea; --accent-soft:#1a2436; --on-accent:#0f1218; --red:#e0776b; --blue:#7fa6ea; }
+  :root:not([data-theme="light"]){ --bg:#0f1218; --surface:#171b23; --text:#e6e8ec; --muted:#9aa2b1; --line:#262b35;
+         --accent:#7fa6ea; --accent-soft:#1a2436; --on-accent:#0f1218; --red:#e0776b; --blue:#7fa6ea; color-scheme:dark; }
 }
+:root[data-theme="dark"]{ --bg:#0f1218; --surface:#171b23; --text:#e6e8ec; --muted:#9aa2b1; --line:#262b35;
+         --accent:#7fa6ea; --accent-soft:#1a2436; --on-accent:#0f1218; --red:#e0776b; --blue:#7fa6ea; color-scheme:dark; }
+:root[data-theme="light"]{ color-scheme:light }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--sans)}
